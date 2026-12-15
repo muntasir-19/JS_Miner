@@ -1,0 +1,5 @@
+# Reports contain verbatim target source (see README "Notes") -- never commit them.
+*.json
+__pycache__/
+*.pyc
+.DS_Store
